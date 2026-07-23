@@ -109,12 +109,12 @@ Official Matrix overview: https://matrix.org/ecosystem/sdks
 
 ### Python
 
+- [matrix.py (Code Society Lab)](https://github.com/Code-Society-Lab/matrixpy): A simple, developer-friendly library to create powerful Matrix bots
 - [mautrix-python (mautrix)](https://github.com/mautrix/python): Python 3 asyncio framework
 - [µtrix (Teckids e.V.)](https://edugit.org/Teckids/hacknfun/libs/mytrix): Client library for MicroPython
 - [mxbt (librehub)](https://codeberg.org/librehub/mxbt): Yet another bot library
 - [nio (matrix-nio)](https://github.com/matrix-nio/matrix-nio): Python client library, designed according to sans I/O principles
 - [Simple-Matrix-Bot-Lib (imbev)](https://codeberg.org/imbev/simplematrixbotlib): Easy to use Python bot library
-- [matrix.py (Code Society Lab)](https://github.com/Code-Society-Lab/matrixpy): A simple, developer-friendly library to create powerful Matrix bots
 
 ### Ruby
 
