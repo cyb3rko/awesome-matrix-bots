@@ -114,6 +114,7 @@ Official Matrix overview: https://matrix.org/ecosystem/sdks
 - [mxbt (librehub)](https://codeberg.org/librehub/mxbt): Yet another bot library
 - [nio (matrix-nio)](https://github.com/matrix-nio/matrix-nio): Python client library, designed according to sans I/O principles
 - [Simple-Matrix-Bot-Lib (imbev)](https://codeberg.org/imbev/simplematrixbotlib): Easy to use Python bot library
+- [matrix.py (Code Society Lab)](https://github.com/Code-Society-Lab/matrixpy): A simple, developer-friendly library to create powerful Matrix bots
 
 ### Ruby
 
