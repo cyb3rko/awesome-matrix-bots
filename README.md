@@ -66,6 +66,7 @@ Official Matrix overview: https://matrix.org/ecosystem/integrations
 
 ### Support / Chat Bot
 
+- [Hivekeep (MarlBurroW)](https://github.com/MarlBurroW/hivekeep): Self-hosted platform of AI agents with persistent memory and a web UI, reachable as a Matrix bot
 - [Honoroit (etke.cc)](https://github.com/etkecc/honoroit): Helpdesk bot
 - [Rustix (James)](https://gitlab.com/jpypi/rustix): Chat bot
 
